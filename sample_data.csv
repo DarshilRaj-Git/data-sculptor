@@ -1,0 +1,11 @@
+product,revenue,profit,stock,expenses,category
+Electronics,15000,3000,120,12000,Tech
+Accessories,8000,2400,200,5600,Tech
+Furniture,12000,2800,45,9200,Home
+Books,5000,1500,300,3500,Education
+Clothing,9500,3200,150,6300,Fashion
+Sports Equipment,7000,1800,80,5200,Sports
+Kitchen Appliances,11000,2900,60,8100,Home
+Toys,6500,2100,180,4400,Kids
+Office Supplies,4500,1400,250,3100,Business
+Beauty Products,8500,2700,140,5800,Personal Care
